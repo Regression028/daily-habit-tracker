@@ -1,0 +1,17 @@
+* { box-sizing: border-box; }
+body { min-height: 100vh; margin: 0; padding: 2rem 1rem; display: grid; place-items: center; background: #f1f5f2; color: #17251d; font-family: system-ui, sans-serif; }
+.app { width: min(100%, 520px); padding: clamp(1.25rem, 5vw, 2.5rem); background: white; border-radius: 20px; box-shadow: 0 16px 50px #193b2517; }
+.eyebrow { margin: 0; color: #52705c; font-size: .8rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+h1 { margin: .4rem 0; font-size: 2.3rem; }
+#date, #summary, .note { color: #627268; }
+form { display: flex; gap: .6rem; margin: 1.5rem 0 1rem; }
+input { min-width: 0; flex: 1; padding: .8rem 1rem; border: 1px solid #cbd6ce; border-radius: 10px; font: inherit; }
+button { padding: .75rem 1rem; border: 0; border-radius: 10px; background: #237a4a; color: white; font: inherit; font-weight: 700; cursor: pointer; }
+ul { display: grid; gap: .65rem; margin: 1rem 0; padding: 0; list-style: none; }
+li { display: flex; align-items: center; gap: .75rem; padding: .85rem; border: 1px solid #e1e9e3; border-radius: 12px; }
+li label { flex: 1; overflow-wrap: anywhere; cursor: pointer; }
+li input { flex: initial; width: 1.2rem; height: 1.2rem; accent-color: #237a4a; }
+li.done label { color: #849188; text-decoration: line-through; }
+li .remove { padding: .45rem .65rem; background: #f2f5f2; color: #48564d; }
+.note { margin-bottom: 0; font-size: .85rem; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
